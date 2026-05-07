@@ -1,0 +1,2 @@
+Q3 Planning meeting for 60 minutes. Participants: Alice, Bob, Carol, Dave. 
+Goals: review Q2 blockers, assign Q3 feature ownership, align on design-to-dev handoff, confirm QA timelines and sprint kickoff date.

@@ -1,0 +1,6 @@
+title,start_time,end_time,priority,type,flexible
+Daily Standup,2025-07-01 09:00,2025-07-01 09:15,high,meeting,no
+Design Review,2025-07-01 09:10,2025-07-01 09:55,high,meeting,no
+Q3 Planning,2025-07-01 10:00,2025-07-01 11:00,high,meeting,no
+1-on-1 with Sarah,2025-07-01 11:05,2025-07-01 11:30,medium,meeting,yes
+Lunch Break,2025-07-01 12:00,2025-07-01 13:00,low,personal,yes

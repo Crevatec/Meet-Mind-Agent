@@ -1,0 +1,23 @@
+Hi team,
+
+We need to hold our Q3 Planning meeting ASAP. 
+
+Attendees: Alice (Product Manager), Bob (Lead Developer), Carol (Designer), Dave (QA Engineer).
+
+Key agenda needs:
+- Review Q2 milestones and blockers
+- Define feature ownership for Q3 roadmap  
+- Align on design handoff process
+- Confirm testing timelines
+
+Deadlines:
+- Feature specs due by end of next week
+- Design mockups needed before development starts
+- QA test plans should be drafted before sprint kickoff
+
+Please come prepared with your team's status updates and blockers.
+
+Urgency: HIGH — we are already behind schedule.
+
+Best,
+Sarah (Engineering Lead)
